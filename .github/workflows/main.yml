@@ -22,7 +22,7 @@ jobs:
     needs: [Build]
     steps:
       - name: Download code
-        uses: actions/download-artifact@v4 action
+        uses: actions/download-artifact@v4
         with:
           name: code
           path: .
